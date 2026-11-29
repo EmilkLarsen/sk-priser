@@ -1,13 +1,13 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "total_rows": 175329,
  "chains": {
   "obi_sk": {
-   "products": 82330,
+   "products": 96155,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18005.1
+   "seconds": 18006.1
   },
   "bauhaus_sk": {
    "error": "HTTPError: HTTP Error 403: Forbidden"
