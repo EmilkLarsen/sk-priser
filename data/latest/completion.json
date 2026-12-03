@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-03",
  "detail": {
   "bauhaus_sk": {
    "rows": 47992,
@@ -7,7 +7,7 @@
   },
   "obi_sk": {
    "rows": 127336,
-   "complete": true
+   "complete": false
   }
  }
 }
