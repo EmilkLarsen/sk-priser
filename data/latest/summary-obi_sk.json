@@ -2,7 +2,11 @@
  "date": "2026-12-04",
  "chains": {
   "obi_sk": {
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "products": 90940,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 0,
+   "seconds": 1807.4
   }
  }
 }
