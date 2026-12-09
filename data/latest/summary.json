@@ -6,11 +6,7 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "bauhaus_sk": {
-   "products": 23530,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18001.9
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  }
 }
