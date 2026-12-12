@@ -1,13 +1,13 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "detail": {
   "bauhaus_sk": {
    "rows": 47984,
    "complete": false
   },
   "obi_sk": {
-   "rows": 127601,
-   "complete": true
+   "rows": 127866,
+   "complete": false
   }
  }
 }
