@@ -1,13 +1,9 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "total_rows": 175881,
  "chains": {
   "obi_sk": {
-   "products": 127882,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 4208.5
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "bauhaus_sk": {
    "error": "HTTPError: HTTP Error 403: Forbidden"
